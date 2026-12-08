@@ -10,7 +10,7 @@ export const course = {
   credits: "3(3-0-6)",
   prerequisite: "SC-071-003 ฟิสิกส์ 1 (Physics 1)",
   year: "2569",
-  githubRepo: "chinturakarn-dot/Mechanics1-test",
+  githubRepo: "chinturakarn-dot/Mechanics1-test2",
   githubBranch: "main",
 };
 
