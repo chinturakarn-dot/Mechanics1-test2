@@ -1,15 +1,16 @@
 // ข้อมูลรายวิชาตาม มคอ.3 (สวท.3) — ใช้ร่วมกันทุกหน้า
 export const course = {
-  code: "EN-012-314",
-  titleTh: "ปัญญาประดิษฐ์",
-  titleEn: "Artificial Intelligence",
-  part: "Machine Learning",
-  instructor: "ผศ.ดร. สรายุทธ กรวิรัตน์",
-  program: "สาขาวิชาวิศวกรรมคอมพิวเตอร์",
+  code: "EN-001-004",
+  titleTh: "กลศาสตร์วิศวกรรม 1",
+  titleEn: "Engineering Mechanics 1",
+  part: "Statics & Dynamics",
+  instructor: "ผศ.ดร. ชินภัทร ธุระการ",
+  program: "สาขาวิชาวิศวกรรมเครื่องกลและเมคคาทรอนิกส์",
   faculty: "คณะวิศวกรรมศาสตร์และเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยกาฬสินธุ์",
+  credits: "3(3-0-6)",
+  prerequisite: "SC-071-003 ฟิสิกส์ 1 (Physics 1)",
   year: "2569",
-  // repo สาธารณะของเว็บนี้ ใช้สร้างลิงก์เปิด notebook ใน Google Colab
-  githubRepo: "babankbro/EN-012-314-AI",
+  githubRepo: "chinturakarn-dot/Mechanics1-test",
   githubBranch: "main",
 };
 

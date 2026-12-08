@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" font-family="sans-serif">
+  <rect width="640" height="280" fill="#f8fafc" rx="12"/>
+  <defs>
+    <marker id="tR" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+    <marker id="tG" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#059669"/></marker>
+  </defs>
+  <text x="28" y="30" font-size="14" font-weight="bold" fill="#0f172a">วิธีภาคตัด (Method of Sections) — ตัดผ่าน EF, BF และ BC</text>
+
+  <!-- Truss geometry: A(90,210), B(230,210), C(370,210), D(510,210), E(230,90), F(370,90) -->
+  <!-- Members -->
+  <g stroke="#334155" stroke-width="3">
+    <line x1="90" y1="210" x2="510" y2="210"/>
+    <line x1="230" y1="90" x2="370" y2="90"/>
+    <line x1="90" y1="210" x2="230" y2="90"/>
+    <line x1="230" y1="210" x2="230" y2="90"/>
+    <line x1="230" y1="210" x2="370" y2="90"/>
+    <line x1="370" y1="210" x2="370" y2="90"/>
+    <line x1="370" y1="90" x2="510" y2="210"/>
+  </g>
+  <!-- Joints -->
+  <g fill="#fff" stroke="#0f172a" stroke-width="2.5">
+    <circle cx="90" cy="210" r="5"/><circle cx="230" cy="210" r="5"/><circle cx="370" cy="210" r="5"/><circle cx="510" cy="210" r="5"/>
+    <circle cx="230" cy="90" r="5"/><circle cx="370" cy="90" r="5"/>
+  </g>
+  <!-- Labels -->
+  <text x="72" y="226" font-size="12" font-weight="bold">A</text>
+  <text x="225" y="228" font-size="12" font-weight="bold">B</text>
+  <text x="366" y="228" font-size="12" font-weight="bold">C</text>
+  <text x="515" y="226" font-size="12" font-weight="bold">D</text>
+  <text x="218" y="80" font-size="12" font-weight="bold">E</text>
+  <text x="368" y="80" font-size="12" font-weight="bold">F</text>
+
+  <!-- Loads & Reactions -->
+  <line x1="230" y1="38" x2="230" y2="82" stroke="#dc2626" stroke-width="2.5" marker-end="url(#tR)"/>
+  <text x="210" y="32" font-size="11" font-weight="bold" fill="#b91c1c">900 N</text>
+  <line x1="370" y1="38" x2="370" y2="82" stroke="#dc2626" stroke-width="2.5" marker-end="url(#tR)"/>
+  <text x="348" y="32" font-size="11" font-weight="bold" fill="#b91c1c">1800 N</text>
+
+  <line x1="90" y1="262" x2="90" y2="218" stroke="#059669" stroke-width="2.5" marker-end="url(#tG)"/>
+  <text x="56" y="268" font-size="11" font-weight="bold" fill="#047857">Ay=1200 N</text>
+  <line x1="510" y1="262" x2="510" y2="218" stroke="#059669" stroke-width="2.5" marker-end="url(#tG)"/>
+  <text x="478" y="268" font-size="11" font-weight="bold" fill="#047857">Dy=1500 N</text>
+
+  <!-- Section Cut a-a -->
+  <line x1="286" y1="56" x2="314" y2="246" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="275" y="50" font-size="12" font-weight="bold" fill="#c2410c">แนวตัด a</text>
+  <text x="316" y="254" font-size="12" font-weight="bold" fill="#c2410c">a</text>
+
+  <!-- Dimensions -->
+  <text x="150" y="205" font-size="11" fill="#475569">3 m</text>
+  <text x="325" y="205" font-size="11" fill="#475569">3 m</text>
+  <text x="435" y="205" font-size="11" fill="#475569">3 m</text>
+  <text x="200" y="154" font-size="11" fill="#475569">4 m</text>
+</svg>

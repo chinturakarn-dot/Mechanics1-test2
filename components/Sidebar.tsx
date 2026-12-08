@@ -158,14 +158,12 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
           <div className="h-px bg-gray-200 dark:bg-gray-800 my-2" />
 
           <SidebarSection title="แหล่งข้อมูล" icon={<FileText className="w-4 h-4" />}>
-            <SidebarLink href="/api/content/datasets/diabetes_binary_classification.csv" label="Dataset: Diabetes (ตัวอย่าง 15 แถว)" external onClick={onClose} />
-            <SidebarLink href="/api/content/datasets/pima_indians_diabetes_real.csv" label="Dataset: Pima Indians Diabetes" external onClick={onClose} />
-            <SidebarLink href="https://colab.research.google.com/" label="Google Colab" external onClick={onClose} />
-            <SidebarLink href="https://scikit-learn.org/stable/" label="scikit-learn Documentation" external onClick={onClose} />
-            <SidebarLink href="https://www.tensorflow.org/" label="TensorFlow / Keras" external onClick={onClose} />
-            <SidebarLink href="https://pytorch.org/" label="PyTorch" external onClick={onClose} />
-            <SidebarLink href="https://archive.ics.uci.edu/" label="UCI ML Repository" external onClick={onClose} />
-            <SidebarLink href="https://www.kaggle.com/datasets" label="Kaggle Datasets" external onClick={onClose} />
+            <SidebarLink href="/exam-prep" label="คู่มือเตรียมสอบ & สูตรสำคัญ" isActive={pathname === "/exam-prep"} onClick={onClose} />
+            <SidebarLink href="/calc-examples" label="รวมโจทย์คำนวณ FBD & ตัวอย่าง" isActive={pathname === "/calc-examples"} onClick={onClose} />
+            <SidebarLink href="https://www.nist.gov/pml/owm/metric-si/si-units" label="NIST SI Units Reference" external onClick={onClose} />
+            <SidebarLink href="https://phet.colorado.edu/en/simulations/filter?subjects=motion" label="PhET Physics Simulations" external onClick={onClose} />
+            <SidebarLink href="https://colab.research.google.com/" label="Google Colab (Python คำนวณ)" external onClick={onClose} />
+            <SidebarLink href="https://docs.sympy.org/latest/index.html" label="SymPy Documentation" external onClick={onClose} />
           </SidebarSection>
         </nav>
       </aside>

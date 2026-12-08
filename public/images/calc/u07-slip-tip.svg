@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" font-family="sans-serif">
+  <rect width="640" height="280" fill="#f8fafc" rx="12"/>
+  <defs>
+    <marker id="fR" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker>
+    <marker id="fG" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#059669"/></marker>
+    <marker id="fB" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker>
+  </defs>
+  <!-- Case 1: Slipping -->
+  <text x="40" y="30" font-size="13" font-weight="bold" fill="#0f172a">1) กรณีไถล (Slipping): F = μs·N</text>
+  <line x1="40" y1="220" x2="290" y2="220" stroke="#475569" stroke-width="3"/>
+  <rect x="130" y="80" width="80" height="140" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <line x1="70" y1="115" x2="128" y2="115" stroke="#2563eb" stroke-width="3" marker-end="url(#fB)"/>
+  <text x="54" y="106" font-size="12" font-weight="bold" fill="#1d4ed8">P_slip = 294 N</text>
+  <line x1="170" y1="150" x2="170" y2="215" stroke="#dc2626" stroke-width="2.5" marker-end="url(#fR)"/>
+  <text x="176" y="160" font-size="11" font-weight="bold" fill="#b91c1c">W = 981 N</text>
+  <line x1="170" y1="262" x2="170" y2="222" stroke="#059669" stroke-width="2.5" marker-end="url(#fG)"/>
+  <text x="176" y="254" font-size="11" font-weight="bold" fill="#047857">N = 981 N</text>
+  <line x1="205" y1="220" x2="125" y2="220" stroke="#dc2626" stroke-width="3" marker-end="url(#fR)"/>
+  <text x="90" y="238" font-size="11" font-weight="bold" fill="#b91c1c">Fs = μs·N = 294 N</text>
+
+  <!-- Case 2: Tipping -->
+  <text x="355" y="30" font-size="13" font-weight="bold" fill="#0f172a">2) กรณีพลิกคว่ำ (Tipping): N ย้ายมาที่มุม A</text>
+  <line x1="355" y1="220" x2="605" y2="220" stroke="#475569" stroke-width="3"/>
+  <rect x="445" y="80" width="80" height="140" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <line x1="385" y1="115" x2="443" y2="115" stroke="#2563eb" stroke-width="3" marker-end="url(#fB)"/>
+  <text x="366" y="106" font-size="12" font-weight="bold" fill="#1d4ed8">P_tip = 262 N</text>
+  <line x1="485" y1="150" x2="485" y2="215" stroke="#dc2626" stroke-width="2.5" marker-end="url(#fR)"/>
+  <text x="456" y="142" font-size="11" font-weight="bold" fill="#b91c1c">W</text>
+  <line x1="525" y1="262" x2="525" y2="222" stroke="#059669" stroke-width="2.5" marker-end="url(#fG)"/>
+  <circle cx="525" cy="220" r="4" fill="#ea580c"/>
+  <text x="532" y="232" font-size="11" font-weight="bold" fill="#c2410c">จุดหมุน A</text>
+  <text x="532" y="256" font-size="11" font-weight="bold" fill="#047857">N (ที่ขอบมุม)</text>
+  <text x="355" y="266" font-size="12" font-weight="bold" fill="#b45309">P_tip (262 N) &lt; P_slip (294 N) → พลิกคว่ำก่อน!</text>
+</svg>

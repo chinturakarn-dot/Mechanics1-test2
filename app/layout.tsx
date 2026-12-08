@@ -18,9 +18,9 @@ const sourceCodePro = Source_Code_Pro({
 });
 
 export const metadata: Metadata = {
-  title: `${course.titleTh} — ${course.part} | ${course.code}`,
+  title: `${course.titleTh} — ${course.titleEn} | ${course.code}`,
   description:
-    "สื่อการสอนออนไลน์รายวิชาปัญญาประดิษฐ์ 11 บทเรียน (AI Hierarchy, Machine Learning และ AI Agent) พร้อมใบงาน แบบทบทวน และแบบทดสอบ",
+    "สื่อการสอนออนไลน์รายวิชากลศาสตร์วิศวกรรม 1 (EN-001-004) 9 หน่วยการเรียนรู้ ตั้งแต่หลักการเบื้องต้น แรง สมดุล โมเมนต์ โครงสร้าง ความเสียดทาน งานเสมือน และพลศาสตร์เบื้องต้น พร้อมใบงาน แบบทบทวน และแบบทดสอบ",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

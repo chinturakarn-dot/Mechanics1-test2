@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Menu, Moon, Sun, Brain, Search, X, ExternalLink } from "lucide-react";
+import { Menu, Moon, Sun, Cog, Search, X, Calculator } from "lucide-react";
 import { modules, type ModuleData } from "@/lib/modules-data";
 import { course } from "@/lib/course";
 
@@ -102,8 +102,8 @@ export default function Header({ onMenuToggle }: HeaderProps) {
           </button>
 
           <Link href="/" className="flex items-center gap-2.5">
-            <div className="w-8 h-8 bg-gradient-to-br from-violet-600 to-blue-600 rounded-lg flex items-center justify-center shadow-sm">
-              <Brain className="w-4 h-4 text-white" />
+            <div className="w-8 h-8 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-lg flex items-center justify-center shadow-sm">
+              <Cog className="w-4 h-4 text-white" />
             </div>
             <div className="hidden sm:block leading-tight">
               <span className="block text-sm font-semibold text-gray-900 dark:text-white">
@@ -146,15 +146,13 @@ export default function Header({ onMenuToggle }: HeaderProps) {
             <Search className="w-5 h-5" />
           </button>
 
-          <a
-            href="https://colab.research.google.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-lg text-orange-700 dark:text-orange-300 bg-orange-50 dark:bg-orange-900/30 hover:bg-orange-100 dark:hover:bg-orange-900/50 transition-colors"
+          <Link
+            href="/calc-examples"
+            className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-lg text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 hover:bg-sky-100 dark:hover:bg-sky-900/50 transition-colors"
           >
-            <ExternalLink className="w-4 h-4" />
-            <span>Google Colab</span>
-          </a>
+            <Calculator className="w-4 h-4" />
+            <span>โจทย์คำนวณ</span>
+          </Link>
 
           <button
             onClick={toggleTheme}

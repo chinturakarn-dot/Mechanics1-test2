@@ -6,7 +6,7 @@ import MarkdownContent from "@/components/MarkdownContent";
 
 export const metadata = {
   title: `ตัวอย่างโจทย์คำนวณ | ${course.code}`,
-  description: "โจทย์คำนวณแนวข้อสอบกลางภาค ข้อ 6–14 พร้อม infographic วิธีทำทีละขั้น และสรุปคำตอบ",
+  description: "รวมตัวอย่างโจทย์คำนวณรายวิชากลศาสตร์วิศวกรรม 1 หน่วยที่ 1–9 พร้อมแผนภาพ FBD วิธีทำทีละขั้น และคำตอบ",
 };
 
 export default async function CalcExamplesPage() {
@@ -24,11 +24,11 @@ export default async function CalcExamplesPage() {
 
       <div className="mb-8">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 text-xs font-medium mb-3">
-          <Calculator className="w-3.5 h-3.5" /> แนวข้อสอบกลางภาค
+          <Calculator className="w-3.5 h-3.5" /> คลังโจทย์คำนวณวิศวกรรม
         </div>
         <h1 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-1">ตัวอย่างโจทย์คำนวณพร้อมวิธีทำ</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400">
-          {course.code} {course.titleTh} — ข้อ 6–14 แบบ (ก) และ (ข) พร้อม infographic
+          {course.code} {course.titleTh} — หน่วยที่ 1–9 พร้อมแผนภาพ FBD / เวกเตอร์และวิธีคำนวณทีละขั้น
         </p>
       </div>
 
